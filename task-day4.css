@@ -1,0 +1,28 @@
+body{
+            background-color: black;
+            color: white;
+        }
+        h3{
+            font-family: 'Times New Roman', Times, serif;
+            color: red;
+        }
+        h4{
+            color: rebeccapurple;
+        }
+        p{
+            font-family: 'Courier New', Courier, monospace;
+            color: cornflowerblue;
+        }
+        li{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        ul{
+            color: burlywood;
+        }
+        strong{
+            font-size: 25px;
+            color: red;
+        }
+        b{
+            color: green;
+        }
